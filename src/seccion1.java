@@ -4,7 +4,7 @@ public class seccion1 {
 
     public static void main(String[] args) throws Exception {
 
-        //1.1
+        //1.1: Creación, actualización y recuperación
         int[] numEnteros = new int[5];
 
         numEnteros[0] = 1;
@@ -20,8 +20,9 @@ public class seccion1 {
         int ultimoElemento = numEnteros[numEnteros.length -1];
 
         System.out.println("Ultimo elemento: " + ultimoElemento);
+        System.out.println("----------------------\n");
 
-        //1.2
+        //1.2: Ordenamiento y Búsqueda
 
         String[] nombres = new String[]{"Paola", "Alejandra", "Juan", "Aitana", "Thiago"};
 

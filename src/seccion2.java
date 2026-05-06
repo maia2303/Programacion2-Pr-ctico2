@@ -19,8 +19,9 @@ public class seccion2 {
         
         strings.remove(strings.size() - 1);
         System.out.println("Lista nueva: " + strings);
+        System.out.println("------------------\n");
 
-        //2.2
+        //2.2: Listas Inmutables vs LinkedList
         List<String> listaInmutable = List.of("Hola", "es", "miercoles");
         
         try {

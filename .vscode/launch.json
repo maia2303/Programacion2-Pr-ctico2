@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Empleado",
+            "request": "launch",
+            "mainClass": "Empleado",
+            "projectName": "Practico 2_5808bf1f"
+        },
+        {
+            "type": "java",
+            "name": "seccion4",
+            "request": "launch",
+            "mainClass": "seccion4",
+            "projectName": "Practico 2_5808bf1f"
+        },
+        {
+            "type": "java",
+            "name": "seccion3",
+            "request": "launch",
+            "mainClass": "seccion3",
+            "projectName": "Practico 2_5808bf1f"
+        },
+        {
+            "type": "java",
             "name": "Current File",
             "request": "launch",
             "mainClass": "${file}"
